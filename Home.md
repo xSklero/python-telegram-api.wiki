@@ -3,5 +3,5 @@
 **[Attributes](https://github.com/xSklero/python-telegram-api/wiki/Attributes)**
 
 
-**Methods:**
+**[Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)**
 
