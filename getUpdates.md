@@ -1,6 +1,6 @@
 # getUpdates Method:
 
-Use this method to receive incoming updates using long polling (wiki). An Array of **Update objects** is returned.
+Use this method to receive incoming updates using long polling. An Array of **Update objects** is returned.
 
 | Parameter | Type     | Required | Description |
 | --------- | -------- | -------- | ----------- |
