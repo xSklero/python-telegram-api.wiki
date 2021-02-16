@@ -14,3 +14,13 @@ If you'd like to make sure that the Webhook request comes from Telegram, we reco
 ## Notes
 1. You will not be able to receive updates using [getUpdates](https://github.com/xSklero/python-telegram-api/wiki/getUpdates) for as long as an outgoing webhook is set up.
 2. Ports currently supported for Webhooks: 443, 80, 88, 8443.
+
+## Example
+```python
+from python_telegram_api import telegram_bot_api
+
+bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
+print(bot.setWebhook('https://d846cca677ee.ngrok.io'))
+
+>>> True
+```
