@@ -2,6 +2,8 @@
 
 | Name | Required Params | Return Type |
 | ---- | --------------- | ----------- |
+| [getDebugMode()](https://github.com/xSklero/python-telegram-api/wiki/getDebugMode) | None | Boolean |
+| [setDebugMode()](https://github.com/xSklero/python-telegram-api/wiki/setDebugMode) | Boolean | Boolean |
 | [getToken()](https://github.com/xSklero/python-telegram-api/wiki/getToken) | None | String |
 | [setToken()](https://github.com/xSklero/python-telegram-api/wiki/setToken) | token | Boolean |
 | [getUpdates()](https://github.com/xSklero/python-telegram-api/wiki/getUpdates) | None | List |
