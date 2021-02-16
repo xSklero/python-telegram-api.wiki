@@ -12,3 +12,13 @@ Use this method to receive incoming updates using long polling. An Array of [Upd
 ## Notes
 1. This method will not work if an outgoing webhook is set up.
 2. In order to avoid getting duplicate updates, recalculate offset after each server response.
+
+## Example
+```python
+from python_telegram_api import telegram_bot_api
+
+bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
+print(bot.getUpdates())
+
+>>> [{'update_id': 919631952, 'message': {'message_id': 633, 'from': {'id': 390018745, 'is_bot': False, 'first_name': 'xSklero', 'username': 'xSklero', 'language_code': 'it'}, 'chat': {'id': 390018745, 'first_name': 'xSklero', 'username': 'xSklero', 'type': 'private'}, 'date': 1613514310, 'text': 'test'}}]
+```
