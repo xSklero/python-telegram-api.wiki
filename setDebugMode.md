@@ -2,6 +2,8 @@
 
 Use this method to set debug mode. When True all responses from Telegram APIs are printed to console.
 
+Set it to True when you need to see Telegram APIs' error messages.
+
 ## Example
 ```python
 from python_telegram_api import telegram_bot_api
