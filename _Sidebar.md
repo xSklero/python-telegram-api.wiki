@@ -4,6 +4,8 @@
   * [Update](https://github.com/xSklero/python-telegram-api/wiki/Update)
   * [WebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/WebhookInfo)
 * [Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)
+  * [getDebugMode](https://github.com/xSklero/python-telegram-api/wiki/getDebugMode)
+  * [setDebugMode](https://github.com/xSklero/python-telegram-api/wiki/setDebugMode)
   * [getToken](https://github.com/xSklero/python-telegram-api/wiki/getToken)
   * [setToken](https://github.com/xSklero/python-telegram-api/wiki/setToken)
   * [getUpdates](https://github.com/xSklero/python-telegram-api/wiki/getUpdates)
