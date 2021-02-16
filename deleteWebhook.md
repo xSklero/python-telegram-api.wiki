@@ -11,6 +11,7 @@ Use this method to remove webhook integration if you decide to switch back to ge
 from python_telegram_api import telegram_bot_api
 
 bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
+bot.setWebhook('https://d846cca677ee.ngrok.io')
 print(bot.deleteWebhook())
 
 >>> True
