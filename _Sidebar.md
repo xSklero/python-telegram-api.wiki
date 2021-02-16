@@ -2,5 +2,7 @@
 * [Attributes](https://github.com/xSklero/python-telegram-api/wiki/Attributes)
 * [Objects](https://github.com/xSklero/python-telegram-api/wiki/Objects)
   * [Update](https://github.com/xSklero/python-telegram-api/wiki/Update)
+  * [WebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/WebhookInfo)
 * [Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)
   * [getUpdates](https://github.com/xSklero/python-telegram-api/wiki/getUpdates)
+  * [setWebhook](https://github.com/xSklero/python-telegram-api/wiki/setWebhook)
