@@ -6,3 +6,5 @@
 * [Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)
   * [getUpdates](https://github.com/xSklero/python-telegram-api/wiki/getUpdates)
   * [setWebhook](https://github.com/xSklero/python-telegram-api/wiki/setWebhook)
+  * [deleteWebhook](https://github.com/xSklero/python-telegram-api/wiki/setWebhook)
+  * [getWebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/getWebhookInfo)
