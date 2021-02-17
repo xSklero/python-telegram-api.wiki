@@ -1,6 +1,6 @@
 # getMe Method:
 
-A simple method for testing your bot's auth token. 
+A simple method to get basic bot informations. 
 Requires no parameters. 
 
 Returns basic information about the bot in form of a [User](https://github.com/xSklero/python-telegram-api/wiki/User) object.
