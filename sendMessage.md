@@ -1,6 +1,6 @@
 # sendMessage Method:
 
-Use this method to send text messages. On success, the sent Message is returned.
+Use this method to send text messages. On success, the sent [Message](https://github.com/xSklero/python-telegram-api/wiki/Message) is returned.
 
 | Parameter | Type     | Required | Description |
 | --------- | -------- | -------- | ----------- |
