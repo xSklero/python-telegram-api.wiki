@@ -30,4 +30,4 @@
 | Name | Required Params | Return Type | Description |
 | ---- | --------------- | ----------- | ----------- |
 | [getDebugMode()](https://github.com/xSklero/python-telegram-api/wiki/getDebugMode) | None | Boolean | Get your debug mode |
-| [setDebugMode()](https://github.com/xSklero/python-telegram-api/wiki/setDebugMode) | Boolean | Boolean | Set your debug mode |
+| [setDebugMode()](https://github.com/xSklero/python-telegram-api/wiki/setDebugMode) | mode | Boolean | Set your debug mode |
