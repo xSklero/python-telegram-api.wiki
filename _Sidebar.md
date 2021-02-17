@@ -18,6 +18,8 @@
     * [setWebhook](https://github.com/xSklero/python-telegram-api/wiki/setWebhook)
     * [deleteWebhook](https://github.com/xSklero/python-telegram-api/wiki/deleteWebhook)
     * [getWebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/getWebhookInfo)
+  * Send Methods
+    * [sendMessage](https://github.com/xSklero/python-telegram-api/wiki/sendMessage)
   * Debug
     * [getDebugMode](https://github.com/xSklero/python-telegram-api/wiki/getDebugMode)
     * [setDebugMode](https://github.com/xSklero/python-telegram-api/wiki/setDebugMode)
