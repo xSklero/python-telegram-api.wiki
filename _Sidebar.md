@@ -4,6 +4,7 @@
   * [Update](https://github.com/xSklero/python-telegram-api/wiki/Update)
   * [WebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/WebhookInfo)
   * [User](https://github.com/xSklero/python-telegram-api/wiki/User)
+  * [Message](https://github.com/xSklero/python-telegram-api/wiki/Message)
 * [Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)
   * Bot basics
     * [getToken](https://github.com/xSklero/python-telegram-api/wiki/getToken)
