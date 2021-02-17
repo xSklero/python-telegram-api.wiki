@@ -19,6 +19,12 @@
 | [deleteWebhook()](https://github.com/xSklero/python-telegram-api/wiki/deleteWebhook) | None | Boolean | Delete actual webhook |
 | [getWebhookInfo()](https://github.com/xSklero/python-telegram-api/wiki/getWebhookInfo) | None | [WebhookInfo object](https://github.com/xSklero/python-telegram-api/wiki/WebhookInfo) | Get actual webhook status |
 
+## Send methods
+
+| Name | Required Params | Return Type | Description |
+| ---- | --------------- | ----------- | ----------- |
+| [sendMessage()](https://github.com/xSklero/python-telegram-api/wiki/sendMessage) | chat_id, text | sent [Message](https://github.com/xSklero/python-telegram-api/wiki/Message) | Send text messages |
+
 ## Debug
 
 | Name | Required Params | Return Type | Description |
