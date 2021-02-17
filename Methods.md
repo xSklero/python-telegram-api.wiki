@@ -12,3 +12,4 @@
 | [setWebhook()](https://github.com/xSklero/python-telegram-api/wiki/setWebhook) | url | Boolean |
 | [deleteWebhook()](https://github.com/xSklero/python-telegram-api/wiki/deleteWebhook) | None | Boolean |
 | [getWebhookInfo()](https://github.com/xSklero/python-telegram-api/wiki/getWebhookInfo) | None | [WebhookInfo](https://github.com/xSklero/python-telegram-api/wiki/WebhookInfo) object |
+| [getMe()](https://github.com/xSklero/python-telegram-api/wiki/getMe) | None | [User](https://github.com/xSklero/python-telegram-api/wiki/User) object |
