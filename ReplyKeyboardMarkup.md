@@ -31,7 +31,7 @@ button4 = bot_utils.getKeyboardButtonPoll('Poll', request_poll=bot_utils.getKeyb
 
 reply_keyboard = bot_utils.getReplyKeyboard([[button1, button2], [button3, button4]])
 
-print(bot.sendMessage(390018745, 'Press on these buttons', reply_markup=reply_keyboard))
+print(reply_keyboard)
 
->>> {'message_id': 668, 'from': {'id': 1312062332, 'is_bot': True, 'first_name': 'myTestBot', 'username': 'myTestBot'}, 'chat': {'id': 390018332, 'first_name': 'xSklero', 'username': 'xSklero', 'type': 'private'}, 'date': 1613600928, 'text': 'Press on these buttons'}
+>>> {'keyboard': [[{'text': 'Simple', 'request_contact': False, 'request_location': False}, {'text': 'Contact', 'request_contact': True, 'request_location': False}], [{'text': 'Location', 'request_contact': False, 'request_location': True}, {'text': 'Poll', 'request_poll': {'type': ''}}]], 'resize_keyboard': False, 'one_time_keyboard': False, 'selective': False}
 ```
