@@ -7,6 +7,8 @@ This object represents an inline keyboard that appears right next to the message
 | inline_keyboard | Array of Array of [InlineKeyboardButton](https://github.com/xSklero/python-telegram-api/wiki/InlineKeyboardButton) | Array of button rows, each represented by an Array of [InlineKeyboardButton](https://github.com/xSklero/python-telegram-api/wiki/InlineKeyboardButton) objects |
 
 ***
+![InlineKeyboard image](https://raw.githubusercontent.com/xSklero/python-telegram-api/main/images_for_wiki/send_message_examples/send_message_buttons.PNG)
+***
 
 ## Utils
 
