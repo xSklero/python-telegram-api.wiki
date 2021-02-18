@@ -13,6 +13,7 @@ This object represents an inline keyboard that appears right next to the message
 ## Utils
 
 ### getInlineKeyboard()
+Returns InlineKeyboardMarkup object
 
 ```python
 from python_telegram_api import bot_utils
