@@ -15,7 +15,7 @@ This object represents a custom keyboard with reply options.
 
 ## Utils
 
-### getReplyKeyboard
+### getReplyKeyboard()
 Returns ReplyKeyboardMarkup object
 
 ```python
