@@ -19,10 +19,7 @@ This object represents a custom keyboard with reply options.
 Returns ReplyKeyboardMarkup object
 
 ```python
-from python_telegram_api import telegram_bot_api
 from python_telegram_api import bot_utils
-
-bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
 
 button1 = bot_utils.getKeyboardButton('Simple')
 button2 = bot_utils.getKeyboardButton('Contact', request_contact=True)
