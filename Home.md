@@ -11,4 +11,4 @@ You can generate your bot using **[BotFather](https://core.telegram.org/bots#6-b
 
 * **[Methods](https://github.com/xSklero/python-telegram-api/wiki/Methods)**
 
-* **[Objects](https://github.com/xSklero/python-telegram-api/wiki/Objects)**
+* **[Objects](https://github.com/xSklero/python-telegram-api/wiki/Objects)** (Dict type)
