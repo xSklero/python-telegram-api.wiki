@@ -19,10 +19,7 @@ This object represents one button of the reply keyboard. For simple text buttons
 Returns simple KeyboardButton object
 
 ```python
-from python_telegram_api import telegram_bot_api
 from python_telegram_api import bot_utils
-
-bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
 
 button1 = bot_utils.getKeyboardButton('Simple')
 button2 = bot_utils.getKeyboardButton('Contact', request_contact=True)
@@ -37,10 +34,7 @@ print(button1, button2, button3)
 Returns poll KeyboardButton object
 
 ```python
-from python_telegram_api import telegram_bot_api
 from python_telegram_api import bot_utils
-
-bot = telegram_bot_api.TelegramBotApi('xxxxxxxxxx:yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy')
 
 button4 = bot_utils.getKeyboardButtonPoll('Poll', request_poll=bot_utils.getKeyboardButtonPollType())
 
