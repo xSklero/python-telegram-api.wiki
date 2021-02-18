@@ -11,6 +11,8 @@ This object represents one button of an inline keyboard. You **must** use exactl
 | switch_inline_query_current_chat |String |<em>Optional</em>. If set, pressing the button will insert the bot's username and the specified inline query in the current chat's input field. Can be empty, in which case only the bot's username will be inserted.|
 
 ***
+![InlineKeyboard image](https://raw.githubusercontent.com/xSklero/python-telegram-api/main/images_for_wiki/send_message_examples/send_message_buttons.PNG)
+***
 
 ## Utils
 
