@@ -16,7 +16,7 @@ This object represents one button of an inline keyboard. You **must** use exactl
 
 ## Utils
 
-### getInlineKeyboardButtonWithUrl
+### getInlineKeyboardButtonWithUrl()
 Returns InlineKeyboardButton object with url field
 
 ```python
@@ -30,7 +30,7 @@ print(button1)
 
 ***
 
-### getInlineKeyboardButtonWithCallback
+### getInlineKeyboardButtonWithCallback()
 Returns InlineKeyboardButton object with callback_data field
 
 ```python
@@ -44,7 +44,7 @@ print(button2)
 
 ***
 
-### getInlineKeyboardButtonWithSwichInline
+### getInlineKeyboardButtonWithSwichInline()
 Returns InlineKeyboardButton object with switch_inline_query field
 
 ```python
@@ -58,7 +58,7 @@ print(button3)
 
 ***
 
-### getInlineKeyboardButtonWithSwichInlineCurrentChat
+### getInlineKeyboardButtonWithSwichInlineCurrentChat()
 Returns InlineKeyboardButton object with switch_inline_query_current_chat field
 
 ```python
